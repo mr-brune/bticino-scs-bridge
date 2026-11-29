@@ -53,14 +53,14 @@ remote_receiver:
     number: GPIO20
     mode:
       input: True
-  filter: 12us
+  filter: 6us
   tolerance:
     type: time
-    value: 25us
+    value: 10us
   idle: 1500us
   buffer_size: 15kB
   rmt_symbols: 96
-  clock_resolution: 1000000
+  clock_resolution: 8000000
   on_bticino_scs:
     then:
       - lambda: |-
