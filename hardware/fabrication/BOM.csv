@@ -1,0 +1,28 @@
+Designators,Board Qty,Value / Description,Manufacturer Part Number,LCSC Part Number,Manufacturer,Package,Notes
+C1;C18;C20;C21;C22;C23,6,100nF ±10% 50V X7R 0805,0805X7R104K500NT,C48579601,AIDE CAPACITOR,0805,
+C17,1,4.7uF ±10% 50V X7R 0805,CGA0805X7R475K500MT,C6119944,HRE,0805,
+C15;C19,2,22uF 16V X5R,CS3216X5R226M160NRI,C5177178,SAMWHA,1206,
+U4,1,Adjustable step-down regulator LMR14030,LMR14030SDDAR,C182078,TI,SO-8-EP,
+D2;D4;D9,3,100V 200mA diode,MMBD4148SE-JSM,C18189097,JSMSEMI,SOT-23-3,Verify D4 device against the Altium source
+L3;L4,2,2.2uH ±20% 4.5A inductor,ZECD54-2R2M,C41408588,ZE,"SMD 5.8x5.2mm",
+D3;D5;D6;D10;D11;D12,6,100V 3A Schottky diode,SS310,C2848687,GOODWORK,SMA,
+Q1;Q3,2,NPN transistor 45V 500mA,BC817-40,C2926190,FOSAN,SOT-23,
+Q2,1,N-channel MOSFET 60V,SI2310,C54863561,SEP,SOT-23,
+C24,1,2-line common-mode choke 1.02kOhm 3A,SMCM7060-102T,C381615,Shun Xiang Nuo,"SMD 7x6mm",Reference designator follows exported board BOM
+U3,1,ESP32-C3 Super Mini,,,,Module,User-specified module; confirm footprint and exact variant
+R1,1,68 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R4;R7;R10;R14,4,10 kOhm,,,,TBD,Value and references from schematic; choose footprint/MPN to match PCB
+R5,1,43 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R6,1,1 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R8,1,200 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R9,1,470 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R11,1,3.3 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R12,1,33 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R13,1,12 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R15;R16,2,0 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R17,1,22 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R18,1,100 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+R21,1,1 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
+D7;D8,2,Unidentified diode/protection parts,,,,TBD,Part number and exact type missing from supplied parts list; verify before ordering
+C16,1,Input connector,,,,TBD,Connector type and part number not provided
+RX_ESP;TX_ESP;Vout,3,Connector/header or test-point hardware,,,,TBD,Exact implementation and part numbers not provided

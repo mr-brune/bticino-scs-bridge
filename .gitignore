@@ -1,0 +1,16 @@
+.esphome/
+build/
+secrets.yaml
+**/secrets.yaml
+*.bin
+*.elf
+*.map
+*.log
+log*.txt
+__pycache__/
+*.py[cod]
+.DS_Store
+History/
+__Previews/
+*.PrjPcbStructure
+*.PrjPcb.Zip

@@ -1,0 +1,114 @@
+substitutions:
+  name: "scs-bticino-bridge"
+  friendly_name: "BTicino SCS Bridge"
+
+esphome:
+  name: ${name}
+  friendly_name: ${friendly_name}
+
+esp32:
+  variant: esp32c3
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+    
+# Caricamento del componente esterno locale BTicino SCS
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [ bticino_scs ]
+
+bticino_scs:
+
+wifi:
+  power_save_mode: NONE # Mantiene il modem Wi-Fi sempre attivo (~60-70 mA costanti)
+  output_power: 8.5dB 
+  fast_connect: true
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "${name}_fallback"
+    password: !secret fallback_password
+
+logger:
+  hardware_uart: USB_SERIAL_JTAG
+  level: DEBUG
+
+api:
+  encryption:
+    key: !secret bticino__api_key
+  batch_delay: 0ms # Invia subito ogni messaggio del bus a Home Assistant
+
+ota:
+  - platform: esphome
+    encryption:
+
+captive_portal:
+
+remote_receiver:
+  pin:
+    number: GPIO20
+    mode:
+      input: True
+  filter: 12us
+  tolerance:
+    type: time
+    value: 25us
+  idle: 1500us
+  buffer_size: 15kB
+  rmt_symbols: 96
+  clock_resolution: 1000000
+  on_bticino_scs:
+    then:
+      - lambda: |-
+          char buf[128];
+          x.format_to(buf, sizeof(buf));
+          ESP_LOGI("bticino_scs", "Messaggio ricevuto: %s", buf);
+
+text:
+  - platform: bticino_scs
+    name: "Messaggio SCS personalizzato"
+    transmitter_id: scs_transmitter
+    mode: text
+    min_length: 20
+    max_length: 47
+
+remote_transmitter:
+  id: scs_transmitter
+  pin: GPIO21
+  carrier_duty_percent: 100%
+  non_blocking: true
+
+button:
+  - platform: template
+    name: "Apri cancello esterno"
+    on_press:
+      - remote_transmitter.transmit_bticino_scs:
+          transmitter_id: scs_transmitter
+          unlock:
+            a: 0
+  - platform: template
+    name: "Apri cancello scale"
+    on_press:
+      - remote_transmitter.transmit_bticino_scs:
+          transmitter_id: scs_transmitter
+          unlock:
+            a: 1
+
+  - platform: template
+    name: "Chiama intercom gruppo N=2 (MOD=7)"
+    icon: mdi:phone-outgoing
+    on_press:
+      # Chiamata di gruppo verificata: squillano entrambi i citofoni N=2.
+      - remote_transmitter.transmit_bticino_scs:
+          transmitter_id: scs_transmitter
+          bytes: [0xB0, 0x02, 0x60, 0x0C]
+      - delay: 250ms
+      - remote_transmitter.transmit_bticino_scs:
+          transmitter_id: scs_transmitter
+          bytes: [0x91, 0x02, 0x60, 0x0C]
+      - delay: 1.25s
+      - remote_transmitter.transmit_bticino_scs:
+          transmitter_id: scs_transmitter
+          bytes: [0xB2, 0x02, 0x60, 0x0C]
