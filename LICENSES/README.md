@@ -1,6 +1,6 @@
 # License scope
 
-- Firmware and software in `firmware/`: MIT.
+- Firmware and software, including `components/` and the root ESPHome example: MIT.
 - Original hardware design files in `hardware/`: CERN-OHL-W-2.0.
 
 Do not include third-party source repositories in this project. Link to them

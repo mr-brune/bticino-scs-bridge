@@ -12,10 +12,12 @@ esp32:
   framework:
     type: esp-idf
     
-# Caricamento del componente esterno locale BTicino SCS
+# Caricamento del componente BTicino SCS da GitHub
 external_components:
   - source:
-      type: local
+      type: git
+      url: https://github.com/mr-brune/bticino-scs-bridge
+      ref: main
       path: components
     components: [ bticino_scs ]
 

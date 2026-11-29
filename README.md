@@ -18,13 +18,26 @@ check the wiring and GPIO assignments against your own board.
 ## Setup
 
 1. Install ESPHome.
-2. Copy `firmware/secrets.yaml.example` to `firmware/secrets.yaml` and fill in your values.
-3. Check the GPIO assignments in `firmware/bticino_scs_example.yaml` against your hardware.
+2. Create a `secrets.yaml` file in the repository root with your Wi-Fi credentials
+   and a unique API encryption key:
+
+   ```yaml
+   wifi_ssid: "YOUR_WIFI_SSID"
+   wifi_password: "YOUR_WIFI_PASSWORD"
+   fallback_password: "CHOOSE_A_PASSWORD"
+   bticino__api_key: "YOUR_BASE64_ENCRYPTION_KEY"
+   ```
+
+   Generate the encryption key with `openssl rand -base64 32`. The root
+   `.gitignore` excludes `secrets.yaml`; do not commit your credentials.
+
+3. The BTicino SCS component is loaded automatically from this GitHub repository
+   (the `main` branch); no local component installation is needed.
 4. Validate and compile:
 
    ```sh
-   esphome config firmware/bticino_scs_example.yaml
-   esphome compile firmware/bticino_scs_example.yaml
+   esphome config bticino_scs_example.yaml
+   esphome compile bticino_scs_example.yaml
    ```
 
 ## Hardware files
