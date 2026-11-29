@@ -1,10 +1,10 @@
 # Fabrication exports
 
-- `gerber/`: copper, solder-mask, silkscreen, paste and mechanical Gerber layers.
-- `drill/`: plated Excellon drill file.
-- `BOM.csv`: provisional per-board component list. `TBD` entries need checking
-  against the native Altium source before ordering.
+- `gerber/`: KiCad copper, solder-mask, silkscreen, paste and mechanical layers,
+  plus the Gerber job file.
+- `drill/`: KiCad plated and non-plated Excellon drill files.
+- `BOM.csv`: component list exported from the KiCad project.
 
-The quantities in `BOM.csv` are per board, not the supplier pack quantities.
-No assembly plan or pick-and-place file is included. Confirm these exports match
-the final Altium revision before manufacturing.
+These exports were generated from the board in `../kicad/`. Confirm board
+revision, component sourcing and manufacturing requirements before ordering.
+No assembly or pick-and-place files are included.

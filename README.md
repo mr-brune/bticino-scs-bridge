@@ -2,7 +2,9 @@
 
 ESPHome firmware for connecting an ESP32-C3 to a BTicino SCS two-wire bus and Home Assistant.
 
-![PCB render](images/pcb-render.png)
+![PCB - lato componenti](images/SCS_BTICINO_FRONT.png)
+
+![PCB - lato saldature](images/SCS_BTICINO_BACK.png)
 
 ## Features
 
@@ -27,11 +29,12 @@ check the wiring and GPIO assignments against your own board.
 
 ## Hardware files
 
-The exported schematic, Gerbers, plated drill file and a provisional BOM are in
-`hardware/`. The Altium project files (`.PrjPcb`, `.SchDoc`, `.PcbDoc`) were not
-included in the supplied export, so the editable source is still missing.
-The BOM marks unspecified parts and footprints as `TBD`; verify it against the
-native Altium design before ordering or calling it a complete production BOM.
+The editable KiCad project, board, schematics and custom footprint library are
+in `hardware/kicad/`. Current Gerber and drill exports and the KiCad BOM are in
+`hardware/fabrication/`. Open `hardware/kicad/SCS_BTICINO.kicad_pro` with KiCad
+10 or newer. The schematic is also available as
+[PDF](hardware/kicad/scs.pdf). Check the fabrication exports and component
+sourcing before manufacturing.
 
 ## License
 

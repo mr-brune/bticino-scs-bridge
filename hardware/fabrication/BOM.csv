@@ -1,28 +1,29 @@
-Designators,Board Qty,Value / Description,Manufacturer Part Number,LCSC Part Number,Manufacturer,Package,Notes
-C1;C18;C20;C21;C22;C23,6,100nF ±10% 50V X7R 0805,0805X7R104K500NT,C48579601,AIDE CAPACITOR,0805,
-C17,1,4.7uF ±10% 50V X7R 0805,CGA0805X7R475K500MT,C6119944,HRE,0805,
-C15;C19,2,22uF 16V X5R,CS3216X5R226M160NRI,C5177178,SAMWHA,1206,
-U4,1,Adjustable step-down regulator LMR14030,LMR14030SDDAR,C182078,TI,SO-8-EP,
-D2;D4;D9,3,100V 200mA diode,MMBD4148SE-JSM,C18189097,JSMSEMI,SOT-23-3,Verify D4 device against the Altium source
-L3;L4,2,2.2uH ±20% 4.5A inductor,ZECD54-2R2M,C41408588,ZE,"SMD 5.8x5.2mm",
-D3;D5;D6;D10;D11;D12,6,100V 3A Schottky diode,SS310,C2848687,GOODWORK,SMA,
-Q1;Q3,2,NPN transistor 45V 500mA,BC817-40,C2926190,FOSAN,SOT-23,
-Q2,1,N-channel MOSFET 60V,SI2310,C54863561,SEP,SOT-23,
-C24,1,2-line common-mode choke 1.02kOhm 3A,SMCM7060-102T,C381615,Shun Xiang Nuo,"SMD 7x6mm",Reference designator follows exported board BOM
-U3,1,ESP32-C3 Super Mini,,,,Module,User-specified module; confirm footprint and exact variant
-R1,1,68 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R4;R7;R10;R14,4,10 kOhm,,,,TBD,Value and references from schematic; choose footprint/MPN to match PCB
-R5,1,43 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R6,1,1 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R8,1,200 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R9,1,470 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R11,1,3.3 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R12,1,33 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R13,1,12 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R15;R16,2,0 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R17,1,22 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R18,1,100 kOhm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-R21,1,1 Ohm,,,,TBD,Value from schematic; choose footprint/MPN to match PCB
-D7;D8,2,Unidentified diode/protection parts,,,,TBD,Part number and exact type missing from supplied parts list; verify before ordering
-C16,1,Input connector,,,,TBD,Connector type and part number not provided
-RX_ESP;TX_ESP;Vout,3,Connector/header or test-point hardware,,,,TBD,Exact implementation and part numbers not provided
+"Id";"Riferimento";"Impronta";"Quantità";"Valore";"Produttore";
+1;"C1, C18, C20, C21, C22, C23";"0805 CAPACITOR FP";6;"100nF";;;
+2;"C15, C19";"1206 CAPACITOR FP";2;"22uF";;;
+3;"C16";"KF301-2P-Footprint-1";1;"KF301-2P";;;
+4;"C17";"0805 CAPACITOR FP";1;"4.7uF";;;
+5;"C24";"CHOKE-Footprint-1";1;"SMCM7060-102T";;;
+6;"D2, D4, D9";"FP-SOT23-IPC_A";3;"MMBD4148SE";;;
+7;"D3, D5, D6, D10, D11, D12";"JCET-SMB-2_M";6;"SS54B";;;
+8;"D7, D8";"DO-214AC";2;"SMAJ30CA TVS";;;
+9;"L3, L4";"SMD,5.8x5.2mm";2;"TCK-078";;;
+10;"Q1, Q3";"FP-SOT23-IPC_A";2;"BC817-40";;;
+11;"Q2";"FP-SOT23-IPC_A";1;"SI2310";;;
+12;"R1";"0805 RESISTOR FP";1;"68";;;
+13;"R4, R7, R10, R14";"0805 RESISTOR FP";4;"10K";;;
+14;"R5";"0805 RESISTOR FP";1;"43K";;;
+15;"R6";"0805 RESISTOR FP";1;"1K";;;
+16;"R8";"0805 RESISTOR FP";1;"200K";;;
+17;"R9";"0805 RESISTOR FP";1;"470";;;
+18;"R11";"0805 RESISTOR FP";1;"3.3";;;
+19;"R12";"0805 RESISTOR FP";1;"33K";;;
+20;"R13";"0805 RESISTOR FP";1;"12K";;;
+21;"R15, R16";"0805 RESISTOR FP";2;"0";;;
+22;"R17";"0805 RESISTOR FP";1;"22";;;
+23;"R18";"0805 RESISTOR FP";1;"100K";;;
+24;"R21";"0805 RESISTOR FP";1;"1";;;
+25;"RX_ESP1, TX_ESP1";"New footprint 1";2;"hole per pcb sotto";;;
+26;"U3";"MODULE_ESP32-C3_SUPERMINI";1;"ESP32-C3_SUPERMINI_SMD";;;
+27;"U4";"SOIC127P600X170-9N";1;"LMR14030SDDAR";;;
+28;"Vout1";"Copy of New footprint 1";1;"wire arness per molex 1,4mm foto";;;

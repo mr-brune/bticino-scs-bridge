@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SCS_BTICINO-import-fps") (type "KiCad") (uri "${KIPRJMOD}/SCS_BTICINO-import-fps.pretty") (options "kicad_import_cache=1") (descr ""))
+)
