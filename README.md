@@ -49,6 +49,11 @@ in `hardware/kicad/`. Current Gerber and drill exports and the KiCad BOM are in
 [PDF](hardware/kicad/scs.pdf). Check the fabrication exports and component
 sourcing before manufacturing.
 
+## Assembled boards
+
+I sell fully assembled boards. For availability and details, contact
+[marcibr20@gmail.com](mailto:marcibr20@gmail.com).
+
 ## License
 
 - Firmware and software: MIT, see [`LICENSES/MIT.txt`](LICENSES/MIT.txt).
