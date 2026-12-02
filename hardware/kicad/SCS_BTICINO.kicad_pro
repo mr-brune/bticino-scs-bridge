@@ -990,7 +990,7 @@
         "uuid": "ff415456-4291-4ea3-982f-59acf285804b"
       }
     ],
-    "used_designators": "#PWR1-23,C1,C15-24,D2-12,L3-4,Q1-3,R1,R4-18,R21,RX_ESP1,TX_ESP1,U3-4,Vout1",
+    "used_designators": "#PWR1-23,C1-2,C15-24,D2-12,L3-4,Q1-3,R1,R4-19,R21,RX_ESP1,TX_ESP1,U3-4,Vout1",
     "variants": []
   },
   "sheets": [

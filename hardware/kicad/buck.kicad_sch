@@ -825,6 +825,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -3191,6 +3368,12 @@
 		(uuid "5da41ddd-aa53-4556-90a3-a0d26975306e")
 	)
 	(junction
+		(at 77.47 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61d54bc9-fe69-4359-99cb-f486528bfe56")
+	)
+	(junction
 		(at 194.31 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3239,6 +3422,12 @@
 		(uuid "a9f98baf-d500-4e4a-a177-a3f49b5ba91d")
 	)
 	(junction
+		(at 77.47 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3533fe8-b8f4-430e-aa77-f1e2b8c845b3")
+	)
+	(junction
 		(at 66.04 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3275,6 +3464,16 @@
 			(type default)
 		)
 		(uuid "05ba9fe7-104c-45f2-a62d-4ff9a5c7199b")
+	)
+	(wire
+		(pts
+			(xy 57.15 50.8) (xy 77.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0693cfc6-376a-4c5c-9832-617b16a24d0b")
 	)
 	(wire
 		(pts
@@ -3335,6 +3534,26 @@
 			(type default)
 		)
 		(uuid "1029ad39-cfdb-42d6-abbb-1514f10025b7")
+	)
+	(wire
+		(pts
+			(xy 77.47 50.8) (xy 77.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f234d0-6656-4258-b4dd-2a790bc216e5")
+	)
+	(wire
+		(pts
+			(xy 57.15 58.42) (xy 57.15 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d22e22-2ab0-4cff-8117-66b77adcd327")
 	)
 	(wire
 		(pts
@@ -3408,6 +3627,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 74.93) (xy 77.47 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c0bc697-b44e-4f18-84cf-8c9228f11aab")
+	)
+	(wire
+		(pts
 			(xy 219.71 52.07) (xy 232.41 52.07)
 		)
 		(stroke
@@ -3418,7 +3647,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 60.96) (xy 87.63 68.58)
+			(xy 87.63 60.96) (xy 87.63 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3528,6 +3757,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 74.93) (xy 77.47 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3ded57-241e-44d1-8a9c-88e10fba45e7")
+	)
+	(wire
+		(pts
 			(xy 147.32 129.54) (xy 147.32 125.73)
 		)
 		(stroke
@@ -3608,7 +3847,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 59.69) (xy 77.47 82.55)
+			(xy 77.47 59.69) (xy 77.47 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3738,7 +3977,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 52.07) (xy 77.47 46.99)
+			(xy 77.47 52.07) (xy 77.47 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4018,7 +4257,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 46.99) (xy 34.29 46.99)
+			(xy 19.05 46.99) (xy 20.32 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4048,13 +4287,13 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 73.66) (xy 87.63 82.55)
+			(xy 39.37 46.99) (xy 33.02 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd1b2298-87f9-4968-9cca-71caadbce59e")
+		(uuid "db0f0e88-f544-467f-9e23-a87fa6352e13")
 	)
 	(wire
 		(pts
@@ -4085,6 +4324,16 @@
 			(type default)
 		)
 		(uuid "e3fddc7f-8c75-47d4-94a7-8e40ec22dbdf")
+	)
+	(wire
+		(pts
+			(xy 57.15 66.04) (xy 57.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5291b89-bba0-4939-803b-884ece896ba4")
 	)
 	(wire
 		(pts
@@ -4168,7 +4417,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 46.99) (xy 46.99 46.99)
+			(xy 49.53 46.99) (xy 44.45 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4270,7 +4519,7 @@
 	)
 	(global_label "BUS+"
 		(shape passive)
-		(at 33.02 46.99 180)
+		(at 19.05 46.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4279,7 +4528,7 @@
 		)
 		(uuid "43fb6119-45b6-4612-b445-bf37b730c42b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 46.99 0)
+			(at 19.05 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,6 +5907,207 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 41.91 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51739f00-0b75-4221-9ea2-72ce9f1afb71")
+		(property "Reference" "R19"
+			(at 38.735 41.783 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "47"
+			(at 41.402 44.196 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "SCS_BTICINO-import-fps:0805 RESISTOR FP"
+			(at 41.91 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 41.91 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ROHS COMPLIANT" ""
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MAX OPERATING TEMPERATURE" "155°C"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "VOLTAGE RATING" ""
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TOLERANCE" "5%"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "33K"
+			(at 38.735 44.323 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "POWER" "125mW"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "CASE/PACKAGE" "0805"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MOUNTING TECHNOLOGY" ""
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MIN OPERATING TEMPERATURE" "-55°C"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PINS" "2"
+			(at 42.926 60.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(pin "2"
+			(uuid "917910b9-84f2-4b82-929c-40798c2b0096")
+		)
+		(pin "1"
+			(uuid "9ec43f15-7f10-4197-bf5a-d847cb9d5ac6")
+		)
+		(instances
+			(project "SCS_BTICINO"
+				(path "/ff415456-4291-4ea3-982f-59acf285804b"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SCS_BTICINO-altium-import:GND_POWER_GROUND")
 		(at 147.32 168.91 0)
 		(unit 1)
@@ -5807,7 +6257,7 @@
 	)
 	(symbol
 		(lib_id "marco brunelli:DSKY-AK-2")
-		(at 39.37 44.45 0)
+		(at 25.4 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5817,7 +6267,7 @@
 		(dnp no)
 		(uuid "612f38b5-1ad8-431a-bd35-7cd1a256a29a")
 		(property "Reference" "D3"
-			(at 39.116 52.324 0)
+			(at 25.146 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5828,7 +6278,7 @@
 			)
 		)
 		(property "Value" "SS54B"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +6290,7 @@
 			)
 		)
 		(property "Footprint" "SCS_BTICINO-import-fps:JCET-SMB-2_M"
-			(at 39.37 44.45 0)
+			(at 25.4 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +6301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 44.45 0)
+			(at 25.4 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5862,7 +6312,7 @@
 			)
 		)
 		(property "Description" "Schottky Barrier Rectifier, 40 V, 5 A, -55 to 150 degC, 2-Pin SMD"
-			(at 39.37 44.45 0)
+			(at 25.4 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +6323,7 @@
 			)
 		)
 		(property "PINS" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5885,7 +6335,7 @@
 			)
 		)
 		(property "FORWARD CURRENT" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +6347,7 @@
 			)
 		)
 		(property "DATASHEET URL" "http://wiki.seeedstudio.com/images/3/3f/0310130P1.pdf"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +6359,7 @@
 			)
 		)
 		(property "FORWARD VOLTAGE" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5921,7 +6371,7 @@
 			)
 		)
 		(property "DATASHEET VERSION" "May-13"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5933,7 +6383,7 @@
 			)
 		)
 		(property "PACKAGE REFERENCE" "SMB-2"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5945,7 +6395,7 @@
 			)
 		)
 		(property "ROHS COMPLIANT" "Unknown"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5957,7 +6407,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +6419,7 @@
 			)
 		)
 		(property "PEAK INVERSE VOLTAGE" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5981,7 +6431,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5993,7 +6443,7 @@
 			)
 		)
 		(property "MAX SURGE CURRENT" ""
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +6455,7 @@
 			)
 		)
 		(property "MANUFACTURER URL" "http://www.cj-elec.com/"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6017,7 +6467,7 @@
 			)
 		)
 		(property "MOUNTING TECHNOLOGY" "SM"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6029,7 +6479,7 @@
 			)
 		)
 		(property "PACKAGE DESCRIPTION" "2-Pin Surface Mount Device, Body 4.315 x 3.62 mm"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,7 +6491,7 @@
 			)
 		)
 		(property "MANUFACTURER" "JCET"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6053,7 +6503,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "SMB-2"
-			(at 33.782 44.196 0)
+			(at 19.812 44.196 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,208 +7740,6 @@
 			(project "SCS_BTICINO"
 				(path "/ff415456-4291-4ea3-982f-59acf285804b"
 					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 87.63 71.12 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "927f383c-1609-416d-8f3c-01da4b83f9ba")
-		(property "Reference" "R21"
-			(at 89.916 68.072 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "1"
-			(at 89.916 70.612 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(color 171 30 255 1)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "SCS_BTICINO-import-fps:0805 RESISTOR FP"
-			(at 87.63 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 87.63 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ROHS COMPLIANT" ""
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "155°C"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "VOLTAGE RATING" ""
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "TOLERANCE" "5%"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "1"
-			(at 82.296 70.104 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "POWER" "125mW"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "CASE/PACKAGE" "0805"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MOUNTING TECHNOLOGY" ""
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "PINS" "2"
-			(at 74.422 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(pin "2"
-			(uuid "f34c376d-0ac3-433a-badc-b7fa2b72c1eb")
-		)
-		(pin "1"
-			(uuid "3298b759-6593-4b38-8707-dd8ee2e77c27")
-		)
-		(instances
-			(project "SCS_BTICINO"
-				(path "/ff415456-4291-4ea3-982f-59acf285804b"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -10002,6 +10250,98 @@
 			(project "SCS_BTICINO"
 				(path "/ff415456-4291-4ea3-982f-59acf285804b"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 57.15 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3714bf4-9912-4c8a-b587-7800f4d9ef80")
+		(property "Reference" "C2"
+			(at 60.96 60.0709 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220uF"
+			(at 60.96 62.6109 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Radial_D8.0mm_H11.5mm_P3.50mm"
+			(at 58.1152 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 57.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 62.738 65.278 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f628adb6-cd8b-4939-8755-1caec3c13777")
+		)
+		(pin "1"
+			(uuid "3756a788-46d2-4e40-ae30-92d712cc71d9")
+		)
+		(instances
+			(project "SCS_BTICINO"
+				(path "/ff415456-4291-4ea3-982f-59acf285804b"
+					(reference "C2")
 					(unit 1)
 				)
 			)

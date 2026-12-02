@@ -2298,12 +2298,6 @@
 		)
 	)
 	(junction
-		(at 77.47 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "105339ec-fdea-42a7-a044-435d5992bd31")
-	)
-	(junction
 		(at 87.63 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2374,16 +2368,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6c28abc-018f-40f1-a289-bf29ad69fa70")
-	)
-	(wire
-		(pts
-			(xy 77.47 157.48) (xy 95.25 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c0422fd-cb84-4681-860f-6fbebd7ac31f")
 	)
 	(wire
 		(pts
@@ -2504,16 +2488,6 @@
 			(type default)
 		)
 		(uuid "6552b20a-dfba-46f0-8ebe-109097d32aef")
-	)
-	(wire
-		(pts
-			(xy 95.25 166.37) (xy 95.25 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66307065-c4c5-48d2-beb4-f54ba313f792")
 	)
 	(wire
 		(pts
@@ -2854,16 +2828,6 @@
 			(type default)
 		)
 		(uuid "e98840e9-7d46-48e7-aba3-c26b6df5595c")
-	)
-	(wire
-		(pts
-			(xy 95.25 157.48) (xy 95.25 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed87034b-b8cc-47ff-8aaa-c59cc9f25934")
 	)
 	(wire
 		(pts
@@ -4998,80 +4962,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SCS_BTICINO-altium-import:GND_POWER_GROUND")
-		(at 95.25 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6a06adc1-ecd9-4b04-8d07-83a8c04ccc61")
-		(property "Reference" "#PWR017"
-			(at 95.25 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 95.25 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 95.25 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "38611c64-0bc4-4697-90a1-85856a81866f")
-		)
-		(instances
-			(project "SCS_BTICINO"
-				(path "/cbfb6031-bd54-4e54-9ebf-0eb491d524d4"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 57.15 99.06 180)
 		(unit 1)
@@ -6429,207 +6319,6 @@
 			(project "SCS_BTICINO"
 				(path "/cbfb6031-bd54-4e54-9ebf-0eb491d524d4"
 					(reference "TX_ESP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 95.25 163.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c02d3676-cde0-463c-bc3b-3fc057e4ca78")
-		(property "Reference" "R1"
-			(at 100.838 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "68"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "SCS_BTICINO-import-fps:0805 RESISTOR FP"
-			(at 95.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 95.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ROHS COMPLIANT" ""
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "155°C"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "VOLTAGE RATING" ""
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "TOLERANCE" "5%"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "68"
-			(at 100.838 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "POWER" "125mW"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "CASE/PACKAGE" "0805"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MOUNTING TECHNOLOGY" ""
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "PINS" "2"
-			(at 82.042 164.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(pin "2"
-			(uuid "2b28e915-32b3-49a3-9215-d96465efc54f")
-		)
-		(pin "1"
-			(uuid "11106079-f797-4b75-b866-6f2cdb4c51d6")
-		)
-		(instances
-			(project "SCS_BTICINO"
-				(path "/cbfb6031-bd54-4e54-9ebf-0eb491d524d4"
-					(reference "R1")
 					(unit 1)
 				)
 			)
